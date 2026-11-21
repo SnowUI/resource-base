@@ -3,15 +3,15 @@
   "package": "@snowui-design-system/resource-base",
   "ownerConfirmation": {
     "record": "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
-    "approvedSourceSetSha256": "6881d6a490a36a0be35c47d9422a3834e232aafa43f9d637919761a3ff5de3b6",
-    "currentSourceSetSha256": "6881d6a490a36a0be35c47d9422a3834e232aafa43f9d637919761a3ff5de3b6"
+    "approvedSourceSetSha256": "a56e742b0a08da4df3832e553558ae66e9a3b1cf8463fbb063556fb7ae80a17f",
+    "currentSourceSetSha256": "a56e742b0a08da4df3832e553558ae66e9a3b1cf8463fbb063556fb7ae80a17f"
   },
-  "policySha256": "0930da5a2a42dc52fc0a66ac8438ee2095bde5bce631dc03de722a3c48f36afb",
+  "policySha256": "c1af776cf9b0f76730f8d4ac68e2d965e882b2739ed4127afd337bb34d197906",
   "summary": {
-    "entries": 1517,
-    "sourceFiles": 7810,
-    "packagedFiles": 8616,
-    "resolved": 1517,
+    "entries": 1518,
+    "sourceFiles": 7811,
+    "packagedFiles": 8617,
+    "resolved": 1518,
     "unresolved": 0,
     "mappingErrors": 0
   },
@@ -129609,6 +129609,48 @@
         {
           "path": "assets/logos/arc.svg",
           "sha256": "52e120222de738b0ac8df99da69e3c03653db2a81775b750559778fa20dabd45"
+        }
+      ],
+      "source": {
+        "name": null,
+        "url": null
+      },
+      "sourceVersion": null,
+      "rightsEvidence": [
+        "OWNER_RESOURCE_LICENSE_CONFIRMATION.md"
+      ],
+      "applicableLicense": "Owner-confirmed original third-party license",
+      "brandMark": true,
+      "ownerConfirmed": true,
+      "confirmationRecord": "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
+      "resolution": {
+        "status": "resolved",
+        "evidenceBasis": "owner-confirmed",
+        "mappingBasis": "automated-mapping-verified",
+        "reasons": []
+      }
+    },
+    {
+      "id": "material:logos:authenticator",
+      "kind": "material",
+      "group": "logos",
+      "name": "authenticator",
+      "sourceFiles": [
+        "raw-assets/logos/Authenticator.svg"
+      ],
+      "sourceFileIntegrity": [
+        {
+          "path": "raw-assets/logos/Authenticator.svg",
+          "sha256": "05ff936611899d15f6d8adfa80c5f3ce055c9dea1b0ada2a52ad8285607f6f1a"
+        }
+      ],
+      "packagedFiles": [
+        "assets/logos/authenticator.svg"
+      ],
+      "packagedFileIntegrity": [
+        {
+          "path": "assets/logos/authenticator.svg",
+          "sha256": "05ff936611899d15f6d8adfa80c5f3ce055c9dea1b0ada2a52ad8285607f6f1a"
         }
       ],
       "source": {

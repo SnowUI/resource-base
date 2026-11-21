@@ -8435,6 +8435,14 @@ export const assets = <const>[
   },
   {
     type: "logos",
+    name: "authenticator",
+    pascal_name: "Authenticator",
+    files: [
+      { format: "svg", path: "logos/authenticator.svg" }
+    ],
+  },
+  {
+    type: "logos",
     name: "behance",
     pascal_name: "Behance",
     files: [
