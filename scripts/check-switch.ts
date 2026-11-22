@@ -171,8 +171,12 @@ export async function checkSwitch(options: CheckSwitchOptions): Promise<SwitchRe
     });
     summary[bucket]++;
 
+    const baseDir = path.resolve(__dirname, "..");
+    const relPath = (targetPath: string) =>
+      (path.relative(baseDir, path.resolve(targetPath)) || ".").split(path.sep).join("/");
+
     entries.push({
-      source: { file: u.file, symbol: u.symbol, usageKind: u.usageKind },
+      source: { file: relPath(u.file), symbol: u.symbol, usageKind: u.usageKind },
       current,
       target: resolved
         ? {
@@ -190,11 +194,15 @@ export async function checkSwitch(options: CheckSwitchOptions): Promise<SwitchRe
     });
   }
 
+  const baseDir = path.resolve(__dirname, "..");
+  const relRoot = (targetPath: string) =>
+    (path.relative(baseDir, path.resolve(targetPath)) || ".").split(path.sep).join("/");
+
   const report: SwitchReport = {
     from: options.from ?? "any",
     to: options.to,
     generatedAt: new Date().toISOString(),
-    roots: options.roots.map((r) => path.resolve(r)),
+    roots: options.roots.map((r) => relRoot(r)),
     scannedFiles: new Set(usages.map((u) => u.file)).size,
     summary,
     entries,

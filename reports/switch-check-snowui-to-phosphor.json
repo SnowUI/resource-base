@@ -3,7 +3,7 @@
   "to": "phosphor",
   "generatedAt": "2026-05-21T21:15:33.706Z",
   "roots": [
-    "/Users/yuan/Project/snowui/playground"
+    "../playground"
   ],
   "scannedFiles": 21,
   "summary": {
@@ -16,7 +16,7 @@
   "entries": [
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/Avatar-Demo.svelte",
+        "file": "../playground/demo/Avatar-Demo.svelte",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -30,7 +30,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/AvatarGroup-Demo.svelte",
+        "file": "../playground/demo/AvatarGroup-Demo.svelte",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -44,7 +44,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/Button-Demo.svelte",
+        "file": "../playground/demo/Button-Demo.svelte",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -58,7 +58,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/Form-Demo.svelte",
+        "file": "../playground/demo/Form-Demo.svelte",
         "symbol": "ArrowLineUpDown",
         "usageKind": "named-import"
       },
@@ -72,7 +72,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/Icon-Demo.svelte",
+        "file": "../playground/demo/Icon-Demo.svelte",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -86,7 +86,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/Image-Demo.svelte",
+        "file": "../playground/demo/Image-Demo.svelte",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -100,7 +100,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/LayoutProtocol-Test.svelte",
+        "file": "../playground/demo/LayoutProtocol-Test.svelte",
         "symbol": "ArrowRight",
         "usageKind": "named-import"
       },
@@ -119,7 +119,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/demo/LayoutProtocol-Test.svelte",
+        "file": "../playground/demo/LayoutProtocol-Test.svelte",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -133,7 +133,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/test/component-registry.ts",
+        "file": "../playground/test/component-registry.ts",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -147,7 +147,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/vite.config.ts",
+        "file": "../playground/vite.config.ts",
         "symbol": "FourLeafClover",
         "usageKind": "named-import"
       },
@@ -161,7 +161,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/vite.config.ts",
+        "file": "../playground/vite.config.ts",
         "symbol": "DotCircle",
         "usageKind": "named-import"
       },
@@ -175,7 +175,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/vite.config.ts",
+        "file": "../playground/vite.config.ts",
         "symbol": "ArrowLineUpDown",
         "usageKind": "named-import"
       },
@@ -189,7 +189,7 @@
     },
     {
       "source": {
-        "file": "/Users/yuan/Project/snowui/playground/vite.config.ts",
+        "file": "../playground/vite.config.ts",
         "symbol": "Xcircle",
         "usageKind": "named-import"
       },

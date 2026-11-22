@@ -3,7 +3,7 @@
 - From: `snowui`
 - To: `phosphor`
 - Generated: 2026-05-21T21:15:33.706Z
-- Roots: `/Users/yuan/Project/snowui/playground`
+- Roots: `../playground`
 - Files scanned: 21
 
 ## Summary

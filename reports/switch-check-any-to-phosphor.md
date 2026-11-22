@@ -3,7 +3,7 @@
 - From: `any`
 - To: `phosphor`
 - Generated: 2026-05-22T05:59:42.345Z
-- Roots: `/Users/yuan/Project/snowui/playground`, `/Users/yuan/Project/snowui/resource-react-demo`, `/Users/yuan/Project/snowui/demo-react`
+- Roots: `../playground`, `../resource-react-demo`, `../demo-react`
 - Files scanned: 28
 
 ## Summary
