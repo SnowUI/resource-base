@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "scope": "snowui-resource-base",
+  "language": "en",
+  "standaloneRepoOnly": true,
+  "updated": "2026-11-23",
+  "description": "Self-contained intra-repository linkage contracts for @snowui-design-system/resource-base when cloned standalone from GitHub.",
+  "standaloneAllowlist": [
+    "sync-manifest.json",
+    "scripts/sync-impact.mjs",
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    ".gitignore",
+    "reports/**",
+    "tests/**"
+  ],
+  "coverageProbes": [
+    "raw-assets/icon.svg",
+    "src/index.ts",
+    "scripts/process-all.ts",
+    "scripts/resource-license-manifest.mjs",
+    "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
+    "package.json"
+  ],
+  "points": [
+    {
+      "id": "resource-base.assets.pipeline-and-license",
+      "title": "Raw Assets, Mappings, and Resource License Manifest Integrity",
+      "tier": "L-Gen",
+      "propagation": "immediate",
+      "triggers": [
+        "raw-assets/**",
+        "assets/**",
+        "src/**",
+        "scripts/**",
+        "resource-license-policy.json",
+        "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
+        "RESOURCE_LICENSE_MANIFEST.json",
+        "PACKAGE_LICENSE.md",
+        "THIRD_PARTY_NOTICES.md",
+        "package.json"
+      ],
+      "triggerSignal": "Modified raw design assets, icon resolver/mappings, processing scripts, or license policy metadata",
+      "companions": [
+        "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
+        "RESOURCE_LICENSE_MANIFEST.json",
+        "THIRD_PARTY_NOTICES.md"
+      ],
+      "exemptWhen": "Cleaning up non-shipped local reports without changing asset digests or exports",
+      "immediate": [
+        "Do not add or mutate raw-assets/ without confirmed upstream license compatibility and an updated approvedSourceSetSha256 in OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
+        "Regenerate processed assets, mappings, and RESOURCE_LICENSE_MANIFEST.json via pnpm process && pnpm build:mappings && pnpm license:manifest (keep all report paths repository-relative)"
+      ],
+      "evaluated": [],
+      "mergeMain": [],
+      "acceptanceGate": [
+        "pnpm license:check",
+        "pnpm test:generator",
+        "pnpm test:regression"
+      ],
+      "authorityDoc": "PACKAGE_LICENSE.md"
+    }
+  ]
+}
