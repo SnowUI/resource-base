@@ -12,7 +12,7 @@
 
 ## 1. 启动阅读链与一跳路由
 
-开始任何任务前，先完成 `[Project/AGENTS.md](../../AGENTS.md) → [snowui/AGENTS.md](../AGENTS.md) → 本文件`（独立检出缺少上层规则时先说明缺口，不假称已读取），再按意图一跳直达：
+开始任何任务前，先完成 `[Project/AGENTS.md](../../AGENTS.md) → [snowui/AGENTS.md](../AGENTS.md) → 本文件` 并运行 `node ../../brain/bin/brain.mjs intake --project resource-base --q "<需求词>"`（收尾运行 `brain.mjs done --project snowui ...` 与 `brain.mjs impact snowui`；独立检出缺上层时先说明缺口），再按意图一跳直达：
 
 | 任务意图 | 本仓与共享权威落点 |
 | --- | --- |
