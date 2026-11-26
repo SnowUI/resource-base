@@ -4,6 +4,14 @@
   "description": "SnowUI Design Resource Base - Processes design assets from raw-assets folder, converts black icons to currentColor, generates multi-size bitmaps with 3x retina support, and publishes standardized assets with metadata.",
   "license": "SEE LICENSE IN PACKAGE_LICENSE.md",
   "private": false,
+  "homepage": "https://snowui.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SnowUI/resource-base.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SnowUI/resource-base/issues"
+  },
   "main": "./src/index.ts",
   "types": "./src/index.ts",
   "exports": {
