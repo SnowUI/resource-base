@@ -3,7 +3,7 @@
   "scope": "snowui-resource-base",
   "language": "en",
   "standaloneRepoOnly": true,
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "description": "Self-contained intra-repository linkage contracts for @snowui-design-system/resource-base when cloned standalone from GitHub.",
   "standaloneAllowlist": [
     "sync-manifest.json",
@@ -54,8 +54,10 @@
       ],
       "evaluated": [],
       "mergeMain": [],
+      "staticGate": [
+        "pnpm license:check"
+      ],
       "acceptanceGate": [
-        "pnpm license:check",
         "pnpm test:generator",
         "pnpm test:regression"
       ],

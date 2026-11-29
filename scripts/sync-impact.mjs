@@ -1069,6 +1069,20 @@ function formatReport(report, modeLabel, lang, upstreamHints = {}) {
           : `- [主动评估 -> ${ev.target}] 标尺：${ev.rubric}`
       );
     }
+    if ((point.staticGate ?? []).length) {
+      lines.push(
+        en
+          ? `- [Static Gate (run immediately)] ${point.staticGate.join(' && ')}`
+          : `- [纯静态门禁（写完即跑）] ${point.staticGate.join(' && ')}`
+      );
+    }
+    if ((point.acceptanceGate ?? []).length) {
+      lines.push(
+        en
+          ? `- [Acceptance Gate (wait for Owner approval)] ${point.acceptanceGate.join(' && ')}`
+          : `- [验收测试门禁（须获 Owner 验收指令）] ${point.acceptanceGate.join(' && ')}`
+      );
+    }
     if ((point.mergeMain ?? []).length) {
       lines.push(
         en
