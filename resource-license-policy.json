@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "ownerConfirmation": {
     "record": "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
-    "confirmedAt": "2026-12-01",
-    "approvedSourceSetSha256": "d39b526684ad454a79317573eab0db4b56bb5e1e901c694bf990cc37f94e12a6",
+    "confirmedAt": "2026-12-02",
+    "approvedSourceSetSha256": "87ea20480151e60203a9f667144bfcc37508b11c6cce7b631600c2cf1fbd6f14",
     "hashAlgorithm": "sha256(sorted path + NUL + file SHA256, joined by LF)"
   },
   "collections": {

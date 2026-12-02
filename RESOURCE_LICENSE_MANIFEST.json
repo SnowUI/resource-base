@@ -3,10 +3,10 @@
   "package": "@snowui-design-system/resource-base",
   "ownerConfirmation": {
     "record": "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
-    "approvedSourceSetSha256": "d39b526684ad454a79317573eab0db4b56bb5e1e901c694bf990cc37f94e12a6",
-    "currentSourceSetSha256": "d39b526684ad454a79317573eab0db4b56bb5e1e901c694bf990cc37f94e12a6"
+    "approvedSourceSetSha256": "87ea20480151e60203a9f667144bfcc37508b11c6cce7b631600c2cf1fbd6f14",
+    "currentSourceSetSha256": "87ea20480151e60203a9f667144bfcc37508b11c6cce7b631600c2cf1fbd6f14"
   },
-  "policySha256": "87759eecfdadae4b1ae93b5e204d6308415282e1f75909c68d7d796b79393a47",
+  "policySha256": "0e7b69419d7c321711b3eedb3e6a92c5873846bf3d99101c71c9eb68dd438fb2",
   "summary": {
     "entries": 1518,
     "sourceFiles": 7811,
@@ -131447,7 +131447,7 @@
       "sourceFileIntegrity": [
         {
           "path": "raw-assets/logos/SnowLogo.svg",
-          "sha256": "1cb638ee8b130e466c88fe3291f6b78286a362080f1391c13902686d303f263f"
+          "sha256": "5918a687985f78e74cfbf63dd8cc5c2d800bbb370828d135ac77fc3b5ac6c308"
         }
       ],
       "packagedFiles": [
@@ -131456,7 +131456,7 @@
       "packagedFileIntegrity": [
         {
           "path": "assets/logos/snow-logo.svg",
-          "sha256": "1cb638ee8b130e466c88fe3291f6b78286a362080f1391c13902686d303f263f"
+          "sha256": "5918a687985f78e74cfbf63dd8cc5c2d800bbb370828d135ac77fc3b5ac6c308"
         }
       ],
       "source": {
