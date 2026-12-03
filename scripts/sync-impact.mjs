@@ -695,6 +695,13 @@ function analyze(rootDir, files, manifests, gitRepos, isHub, scopeFilter, lang) 
     }
   }
 
+  // A modified file that is a declared companion of a hit point is already governed by that point.
+  for (const record of hitsByPoint.values()) {
+    for (const resolved of record.companionStatus.keys()) {
+      if (dirtySet.has(resolved)) coveredFiles.add(resolved);
+    }
+  }
+
   const onTouch = collectOnTouchReconciliations(rootDir, scopedFiles, manifests);
   const traceHints = collectHistoricalTraceHints(rootDir, scopedFiles, manifests, isHub);
 
