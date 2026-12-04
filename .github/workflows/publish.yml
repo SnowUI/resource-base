@@ -11,7 +11,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: publish-resource-base-${{ github.ref }}
+  group: publish-resources-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -30,6 +30,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Verify license manifest and publication policy
         run: pnpm license:check
+      - name: Build bundle distribution
+        run: pnpm build:dist
       - name: Run generator tests
         run: pnpm test:generator
       - name: Run regression tests
@@ -42,7 +44,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          PACKAGE_NAME="@snowui-design-system/resource-base"
+          PACKAGE_NAME="@snowui-design-system/resources"
           PACKAGE_VERSION="$(node -p "require('./package.json').version")"
           if [[ "$GITHUB_EVENT_NAME" == "push" ]]; then
             TAG_VERSION="${GITHUB_REF_NAME#v}"
@@ -64,5 +66,5 @@ jobs:
             *) NPM_TAG=latest ;;
           esac
 
-          # Verification checks have already run above; skip lifecycle scripts during OIDC publish.
+          # Verification checks and build have already run above; skip lifecycle scripts during OIDC publish.
           npm publish --ignore-scripts --provenance --access public --tag "$NPM_TAG" --registry=https://registry.npmjs.org/

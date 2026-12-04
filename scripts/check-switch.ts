@@ -1,10 +1,10 @@
 import * as path from "path";
 import { promises as fs } from "fs";
 import { scanUsages, type UsageRecord } from "./scan-usage";
-import { icons } from "../src/icons";
-import { collections, findCollection } from "../src/collections";
-import { resolveIcon } from "../src/icon-resolver";
-import type { IconEntry, ResolvedIcon, IconWeight } from "../src/types";
+import { icons } from "../src/metadata/icons";
+import { collections, findCollection } from "../src/metadata/collections";
+import { resolveIcon } from "../src/metadata/icon-resolver";
+import type { IconEntry, ResolvedIcon, IconWeight } from "../src/metadata/types";
 
 type Bucket = "matched" | "degraded" | "fallback" | "missing" | "preserved";
 

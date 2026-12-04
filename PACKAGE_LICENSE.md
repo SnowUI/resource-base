@@ -1,8 +1,8 @@
 # Package licensing
 
-The runtime processing code and SnowUI-created assets in this package are available under the MIT License below. Phosphor assets remain under their original MIT License with the full copyright notice in `THIRD_PARTY_NOTICES.md`. Other third-party assets remain under their original Owner-verified licenses; they are not relicensed by this package's MIT grant.
+The Svelte component runtime, processing scripts, and SnowUI-created assets in `@snowui-design-system/resources` are available under the MIT License below. Phosphor assets remain under their original MIT License with the full copyright notice in `THIRD_PARTY_NOTICES.md`. Other third-party assets remain under their original Owner-verified licenses; they are not relicensed by this package's MIT grant.
 
-`OWNER_RESOURCE_LICENSE_CONFIRMATION.md` records the Owner's 2026-10-18 confirmation for the exact raw source set identified by SHA-256. Later additions, deletions, renames, or edits are outside that confirmation until re-approved. `RESOURCE_LICENSE_MANIFEST.json` records Owner confirmation separately from automated mapping verification, preserves unknown source versions as `null`, and retains brand-mark status. An `unresolved` entry remains a publication blocker.
+`OWNER_RESOURCE_LICENSE_CONFIRMATION.md` records the Owner's confirmation for the exact raw source set identified by SHA-256. Later additions, deletions, renames, or edits are outside that confirmation until re-approved. `RESOURCE_LICENSE_MANIFEST.json` records Owner confirmation separately from automated asset and component mapping verification, preserves unknown source versions as `null`, and retains brand-mark status. An `unresolved` entry remains a publication blocker.
 
 MIT License
 

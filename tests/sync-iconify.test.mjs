@@ -7,7 +7,7 @@ import { test } from 'node:test';
 
 const require = createRequire(import.meta.url);
 const { syncIconify } = require('../scripts/sync-iconify.ts');
-const { iconifyCollections } = require('../src/iconify-collections.ts');
+const { iconifyCollections } = require('../src/metadata/iconify-collections.ts');
 
 test('已提交的 Iconify 索引包含全部配置图标库', async () => {
   const config = JSON.parse(await readFile(new URL('../iconify-sync.config.json', import.meta.url), 'utf8'));
@@ -17,8 +17,8 @@ test('已提交的 Iconify 索引包含全部配置图标库', async () => {
 
 test('任一在线来源不可用时不覆盖已有索引', async () => {
   const baseDir = await mkdtemp(join(tmpdir(), 'snowui-iconify-sync-'));
-  await mkdir(join(baseDir, 'src'));
-  await writeFile(join(baseDir, 'src', 'iconify-collections.ts'), 'reviewed index\n');
+  await mkdir(join(baseDir, 'src', 'metadata'), { recursive: true });
+  await writeFile(join(baseDir, 'src', 'metadata', 'iconify-collections.ts'), 'reviewed index\n');
   await writeFile(join(baseDir, 'iconify-sync.config.json'), JSON.stringify({
     source: 'api',
     prefixes: ['ph', 'mdi'],
@@ -36,7 +36,7 @@ test('任一在线来源不可用时不覆盖已有索引', async () => {
   };
   try {
     await assert.rejects(syncIconify({ baseDir, mode: 'auto' }), /incomplete source.*mdi/);
-    assert.equal(await readFile(join(baseDir, 'src', 'iconify-collections.ts'), 'utf8'), 'reviewed index\n');
+    assert.equal(await readFile(join(baseDir, 'src', 'metadata', 'iconify-collections.ts'), 'utf8'), 'reviewed index\n');
   } finally {
     globalThis.fetch = originalFetch;
     await rm(baseDir, { recursive: true, force: true });

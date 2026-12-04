@@ -37,6 +37,7 @@ const DEFAULT_IGNORES = new Set([
 ]);
 
 const DEFAULT_PACKAGES = [
+  "@snowui-design-system/resources",
   "@snowui-design-system/resource-svelte",
   "@snowui-design-system/resource-react",
   "@snowui-design-system/resource-base",

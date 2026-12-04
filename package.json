@@ -1,24 +1,49 @@
 {
-  "name": "@snowui-design-system/resource-base",
-  "version": "1.0.33",
-  "description": "SnowUI Design Resource Base - Processes design assets from raw-assets folder, converts black icons to currentColor, generates multi-size bitmaps with 3x retina support, and publishes standardized assets with metadata.",
+  "name": "@snowui-design-system/resources",
+  "version": "1.0.0",
+  "description": "SnowUI Design Resources - Unified Svelte icon and material components, processed SVG/bitmap assets, and icon metadata.",
   "license": "SEE LICENSE IN PACKAGE_LICENSE.md",
   "private": false,
   "homepage": "https://snowui.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SnowUI/resource-base.git"
+    "url": "git+https://github.com/SnowUI/resources.git"
   },
   "bugs": {
-    "url": "https://github.com/SnowUI/resource-base/issues"
+    "url": "https://github.com/SnowUI/resources/issues"
   },
-  "main": "./src/index.ts",
-  "types": "./src/index.ts",
+  "main": "./dist/index.js",
+  "svelte": "./src/index.ts",
+  "sideEffects": [
+    "**/*.svelte",
+    "**/*.css"
+  ],
   "exports": {
     ".": {
-      "import": "./src/index.ts",
-      "require": "./src/index.ts",
-      "types": "./src/index.ts"
+      "svelte": "./src/index.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./icons": {
+      "svelte": "./src/icons/index.ts",
+      "import": "./src/icons/index.ts"
+    },
+    "./icons/snowui": {
+      "svelte": "./src/icons/snowui/index.ts",
+      "import": "./src/icons/snowui/index.ts"
+    },
+    "./icons/phosphor": {
+      "svelte": "./src/icons/phosphor/index.ts",
+      "import": "./src/icons/phosphor/index.ts"
+    },
+    "./icons/special": {
+      "svelte": "./src/icons/special/index.ts",
+      "import": "./src/icons/special/index.ts"
+    },
+    "./metadata": {
+      "import": "./src/metadata/index.ts",
+      "types": "./src/metadata/index.ts"
     },
     "./assets/icons/snowui/*": "./assets/icons/snowui/*",
     "./assets/icons/phosphor/*": "./assets/icons/phosphor/*",
@@ -29,12 +54,18 @@
     "./assets/emoji/*": "./assets/emoji/*",
     "./assets/illustrations/*": "./assets/illustrations/*",
     "./assets/images/*": "./assets/images/*",
-    "./assets/logos/*": "./assets/logos/*"
+    "./assets/logos/*": "./assets/logos/*",
+    "./PACKAGE_LICENSE.md": "./PACKAGE_LICENSE.md",
+    "./THIRD_PARTY_NOTICES.md": "./THIRD_PARTY_NOTICES.md",
+    "./RESOURCE_LICENSE_MANIFEST.json": "./RESOURCE_LICENSE_MANIFEST.json",
+    "./OWNER_RESOURCE_LICENSE_CONFIRMATION.md": "./OWNER_RESOURCE_LICENSE_CONFIRMATION.md"
   },
   "files": [
+    "dist",
     "src",
     "assets",
     "README.md",
+    "AGENTS.md",
     "PACKAGE_LICENSE.md",
     "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
     "RESOURCE_LICENSE_MANIFEST.json",
@@ -43,6 +74,7 @@
   ],
   "keywords": [
     "snowui",
+    "svelte",
     "icons",
     "assets",
     "design-system",
@@ -55,21 +87,30 @@
     "process:icons": "node --import tsx scripts/process-icons.ts",
     "process:materials": "node --import tsx scripts/process-materials.ts",
     "build:mappings": "node --import tsx scripts/build-mappings.ts",
+    "generate": "node --import tsx scripts/generate-svelte.ts",
+    "build:dist": "tsup",
     "sync:iconify": "node --import tsx scripts/sync-iconify.ts",
-    "build": "pnpm process && pnpm build:mappings && pnpm license:manifest && pnpm license:check:structure && pnpm test:generator && pnpm test:regression",
+    "build": "pnpm process && pnpm build:mappings && pnpm generate && pnpm license:manifest && pnpm license:check:structure && pnpm build:dist && pnpm test:generator && pnpm test:regression",
     "license:manifest": "node scripts/resource-license-manifest.mjs",
     "license:check:structure": "node scripts/resource-license-manifest.mjs --check --structure-only",
     "license:check": "node scripts/resource-license-manifest.mjs --check --publication",
     "test:generator": "node --import tsx --test tests/sync-iconify.test.mjs",
-    "prepublishOnly": "pnpm build && pnpm license:check",
+    "prepublishOnly": "pnpm generate && pnpm license:check && pnpm build:dist && pnpm test:generator && pnpm test:regression",
     "scan:usage": "node --import tsx scripts/scan-usage.ts",
     "check:switch": "node --import tsx scripts/check-switch.ts",
     "sync:impact": "node scripts/sync-impact.mjs",
     "test:regression": "node --import tsx scripts/test-regression.ts"
   },
+  "peerDependencies": {
+    "svelte": "^4.0.0 || ^5.0.0"
+  },
   "devDependencies": {
+    "@types/node": "^20.0.0",
     "sharp": "^0.33.0",
+    "svelte": "^5.0.0",
     "svgo": "^3.0.0",
-    "tsx": "^4.7.0"
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.0.0"
   }
 }

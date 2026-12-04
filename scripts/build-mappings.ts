@@ -1,7 +1,7 @@
 import * as path from "path";
 import { promises as fs } from "fs";
 import { writeFile } from "./utils/fs";
-import type { IconMappingEntry, IconEntry } from "../src/types";
+import type { IconMappingEntry, IconEntry } from "../src/metadata/types";
 
 interface MappingSource {
   usageName: string;
@@ -54,7 +54,7 @@ function validateMapping(
 export async function buildMappings(options: BuildOptions = {}): Promise<BuildReport> {
   const baseDir = options.baseDir ?? path.join(__dirname, "..");
   const sourcePath = path.join(baseDir, "raw-assets", "icon-mappings.source.json");
-  const outPath = path.join(baseDir, "src", "icon-mappings.ts");
+  const outPath = path.join(baseDir, "src", "metadata", "icon-mappings.ts");
   const reportPath = path.join(baseDir, "reports", "icon-mappings-report.json");
 
   // 1. 读取人工 source（不存在则按空数组继续）
@@ -67,7 +67,7 @@ export async function buildMappings(options: BuildOptions = {}): Promise<BuildRe
   }
 
   // 2. 读取当前 icons.ts 以校验引用 + 用于自动补 seed
-  const { icons } = (await import(path.join(baseDir, "src", "icons.ts"))) as {
+  const { icons } = (await import(path.join(baseDir, "src", "metadata", "icons.ts"))) as {
     icons: readonly IconEntry[];
   };
   const iconsByCollection = new Map<string, Set<string>>();

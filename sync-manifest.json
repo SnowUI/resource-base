@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "scope": "snowui-resource-base",
+  "scope": "snowui-resources",
   "language": "en",
   "standaloneRepoOnly": true,
-  "updated": "2026-11-29",
-  "description": "Self-contained intra-repository linkage contracts for @snowui-design-system/resource-base when cloned standalone from GitHub.",
+  "updated": "2026-12-05",
+  "description": "Self-contained intra-repository linkage contracts for @snowui-design-system/resources when cloned standalone from GitHub.",
   "standaloneAllowlist": [
     "sync-manifest.json",
     "scripts/sync-impact.mjs",
@@ -12,21 +12,25 @@
     "CLAUDE.md",
     "AGENTS.md",
     ".gitignore",
+    "tsconfig.json",
+    "tsup.config.ts",
     "reports/**",
     "tests/**"
   ],
   "coverageProbes": [
     "raw-assets/icon.svg",
     "src/index.ts",
+    "src/metadata/index.ts",
     "scripts/process-all.ts",
+    "scripts/generate-svelte.ts",
     "scripts/resource-license-manifest.mjs",
     "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
     "package.json"
   ],
   "points": [
     {
-      "id": "resource-base.assets.pipeline-and-license",
-      "title": "Raw Assets, Mappings, and Resource License Manifest Integrity",
+      "id": "resources.assets.pipeline-and-license",
+      "title": "Raw Assets, Svelte Component Generation, Mappings, and Resource License Manifest Integrity",
       "tier": "L-Gen",
       "propagation": "immediate",
       "triggers": [
@@ -39,18 +43,19 @@
         "RESOURCE_LICENSE_MANIFEST.json",
         "PACKAGE_LICENSE.md",
         "THIRD_PARTY_NOTICES.md",
-        "package.json"
+        "package.json",
+        ".github/workflows/publish.yml"
       ],
-      "triggerSignal": "Modified raw design assets, icon resolver/mappings, processing scripts, or license policy metadata",
+      "triggerSignal": "Modified raw design assets, generated Svelte components, icon metadata/mappings, build scripts, or license policy metadata",
       "companions": [
         "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
         "RESOURCE_LICENSE_MANIFEST.json",
         "THIRD_PARTY_NOTICES.md"
       ],
-      "exemptWhen": "Cleaning up non-shipped local reports without changing asset digests or exports",
+      "exemptWhen": "Cleaning up non-shipped local reports without changing asset digests, components, or exports",
       "immediate": [
         "Do not add or mutate raw-assets/ without confirmed upstream license compatibility and an updated approvedSourceSetSha256 in OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
-        "Regenerate processed assets, mappings, and RESOURCE_LICENSE_MANIFEST.json via pnpm process && pnpm build:mappings && pnpm license:manifest (keep all report paths repository-relative)"
+        "Regenerate processed assets, mappings, Svelte components, and RESOURCE_LICENSE_MANIFEST.json via pnpm process && pnpm build:mappings && pnpm generate && pnpm license:manifest (keep all report paths repository-relative)"
       ],
       "evaluated": [],
       "mergeMain": [],
@@ -58,6 +63,7 @@
         "pnpm license:check"
       ],
       "acceptanceGate": [
+        "pnpm build:dist",
         "pnpm test:generator",
         "pnpm test:regression"
       ],

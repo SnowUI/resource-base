@@ -4,7 +4,7 @@ import { writeFile } from "./fs";
 import { toNameVariants } from "./naming";
 import type { IconOutputEntry } from "../process-icons";
 import type { MaterialOutputEntry } from "../process-materials";
-import type { IconEntry, AssetEntry, IconWeight, IconClass } from "../../src/types";
+import type { IconEntry, AssetEntry, IconWeight, IconClass } from "../../src/metadata/types";
 
 interface IconTagData {
   pascal_name: string;
@@ -14,7 +14,7 @@ interface IconTagData {
 const ICON_WEIGHTS: IconWeight[] = ["regular", "thin", "light", "bold", "fill", "duotone"];
 
 async function loadIconTags(baseDir: string): Promise<Map<string, string[]>> {
-  const tagsFilePath = path.join(baseDir, "src", "icon-tags.json");
+  const tagsFilePath = path.join(baseDir, "src", "metadata", "icon-tags.json");
   const tagsMap = new Map<string, string[]>();
 
   try {
@@ -58,7 +58,7 @@ export async function updateCatalog(options: {
   baseDir?: string;
 }): Promise<void> {
   const baseDir = options.baseDir ?? path.join(__dirname, "..", "..");
-  const srcDir = path.join(baseDir, "src");
+  const srcDir = path.join(baseDir, "src", "metadata");
 
   await fs.mkdir(srcDir, { recursive: true });
 

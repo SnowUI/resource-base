@@ -48,7 +48,7 @@ interface SyncReport {
 
 async function tryLoadFromNpm(prefix: string): Promise<IconifyCollectionRaw | null> {
   try {
-    // Resolved relative to this script — requires `@iconify/json` to be installed in resource-base
+    // Resolved relative to this script — requires `@iconify/json` to be installed in resources
     const pkgPath = require.resolve(`@iconify/json/json/${prefix}.json`, { paths: [path.join(__dirname, "..")] });
     const text = await fs.readFile(pkgPath, "utf-8");
     return JSON.parse(text) as IconifyCollectionRaw;
@@ -115,7 +115,7 @@ export async function syncIconify(options: SyncOptions = {}): Promise<SyncReport
   const baseDir = options.baseDir ?? path.join(__dirname, "..");
   const mode = options.mode ?? "manual";
   const configPath = path.join(baseDir, "iconify-sync.config.json");
-  const outPath = path.join(baseDir, "src", "iconify-collections.ts");
+  const outPath = path.join(baseDir, "src", "metadata", "iconify-collections.ts");
   const reportDir = path.join(baseDir, "reports");
 
   let config: SyncConfig;

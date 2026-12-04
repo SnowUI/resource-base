@@ -1,7 +1,7 @@
 import * as path from "path";
 import { promises as fs } from "fs";
-import { resolveIcon } from "../src/icon-resolver";
-import { findCollection } from "../src/collections";
+import { resolveIcon } from "../src/metadata/icon-resolver";
+import { findCollection } from "../src/metadata/collections";
 
 interface Spec {
   usageName: string;

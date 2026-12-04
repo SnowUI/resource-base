@@ -1,62 +1,201 @@
-/**
- * @snowui-design-system/resource-base
- *
- * SnowUI Design Resource Base
- * 提供设计素材元数据、跨图标库映射与解析能力。
- */
-
-// 类型
-export type {
-  IconEntry,
-  AssetEntry,
-  IconWeight,
-  IconClass,
-  IconCollectionMeta,
-  IconMappingEntry,
-  ResolvedIcon,
-} from "./types";
-
-// 图标元数据
+export * from './icons';
+export { iconsByCollection, iconsByDefault } from './icons/by-name';
+export type { IconUsageName, IconCollectionName } from './icons/by-name';
+export { default as Avatar3d01 } from './avatars/Avatar3d01.svelte';
+export { default as Avatar3d02 } from './avatars/Avatar3d02.svelte';
+export { default as Avatar3d03 } from './avatars/Avatar3d03.svelte';
+export { default as Avatar3d04 } from './avatars/Avatar3d04.svelte';
+export { default as AvatarAbstract01 } from './avatars/AvatarAbstract01.svelte';
+export { default as AvatarAbstract02 } from './avatars/AvatarAbstract02.svelte';
+export { default as AvatarAbstract03 } from './avatars/AvatarAbstract03.svelte';
+export { default as AvatarAbstract04 } from './avatars/AvatarAbstract04.svelte';
+export { default as AvatarByewind } from './avatars/AvatarByewind.svelte';
+export { default as AvatarDefault } from './avatars/AvatarDefault.svelte';
+export { default as AvatarFemale01 } from './avatars/AvatarFemale01.svelte';
+export { default as AvatarFemale02 } from './avatars/AvatarFemale02.svelte';
+export { default as AvatarFemale03 } from './avatars/AvatarFemale03.svelte';
+export { default as AvatarFemale04 } from './avatars/AvatarFemale04.svelte';
+export { default as AvatarFemale05 } from './avatars/AvatarFemale05.svelte';
+export { default as AvatarFemale06 } from './avatars/AvatarFemale06.svelte';
+export { default as AvatarMale01 } from './avatars/AvatarMale01.svelte';
+export { default as AvatarMale02 } from './avatars/AvatarMale02.svelte';
+export { default as AvatarMale03 } from './avatars/AvatarMale03.svelte';
+export { default as AvatarMale04 } from './avatars/AvatarMale04.svelte';
+export { default as AvatarMale05 } from './avatars/AvatarMale05.svelte';
+export { default as AvatarMale06 } from './avatars/AvatarMale06.svelte';
+export { default as Geometric01 } from './backgrounds/Geometric01.svelte';
+export { default as Geometric02 } from './backgrounds/Geometric02.svelte';
+export { default as Geometric03 } from './backgrounds/Geometric03.svelte';
+export { default as Geometric04 } from './backgrounds/Geometric04.svelte';
+export { default as Geometric05 } from './backgrounds/Geometric05.svelte';
+export { default as Geometric06 } from './backgrounds/Geometric06.svelte';
+export { default as Geometric07 } from './backgrounds/Geometric07.svelte';
+export { default as Gradient01 } from './backgrounds/Gradient01.svelte';
+export { default as Gradient02 } from './backgrounds/Gradient02.svelte';
+export { default as Gradient03 } from './backgrounds/Gradient03.svelte';
+export { default as Gradient04 } from './backgrounds/Gradient04.svelte';
+export { default as Gradient05 } from './backgrounds/Gradient05.svelte';
+export { default as Gradient06 } from './backgrounds/Gradient06.svelte';
+export { default as Gradient07 } from './backgrounds/Gradient07.svelte';
+export { default as Gradient08 } from './backgrounds/Gradient08.svelte';
+export { default as Gradient09 } from './backgrounds/Gradient09.svelte';
+export { default as Gradient10 } from './backgrounds/Gradient10.svelte';
+export { default as Gradient11 } from './backgrounds/Gradient11.svelte';
+export { default as Gradient12 } from './backgrounds/Gradient12.svelte';
+export { default as Gradient13 } from './backgrounds/Gradient13.svelte';
+export { default as Gradient14 } from './backgrounds/Gradient14.svelte';
+export { default as Minimal01 } from './backgrounds/Minimal01.svelte';
+export { default as Minimal02 } from './backgrounds/Minimal02.svelte';
+export { default as Minimal03 } from './backgrounds/Minimal03.svelte';
+export { default as CursorsBeachball } from './cursors/CursorsBeachball.svelte';
+export { default as CursorsCross } from './cursors/CursorsCross.svelte';
+export { default as CursorsDefault } from './cursors/CursorsDefault.svelte';
+export { default as CursorsHandGrabbing } from './cursors/CursorsHandGrabbing.svelte';
+export { default as CursorsHandOpen } from './cursors/CursorsHandOpen.svelte';
+export { default as CursorsHandPointing } from './cursors/CursorsHandPointing.svelte';
+export { default as CursorsMenu } from './cursors/CursorsMenu.svelte';
+export { default as CursorsMove } from './cursors/CursorsMove.svelte';
+export { default as CursorsResizeDown } from './cursors/CursorsResizeDown.svelte';
+export { default as CursorsResizeLeftRight } from './cursors/CursorsResizeLeftRight.svelte';
+export { default as CursorsResizeLeft } from './cursors/CursorsResizeLeft.svelte';
+export { default as CursorsResizeNorthEastSouthWest } from './cursors/CursorsResizeNorthEastSouthWest.svelte';
+export { default as CursorsResizeNorthSouth } from './cursors/CursorsResizeNorthSouth.svelte';
+export { default as CursorsResizeNorthWestSouthEast } from './cursors/CursorsResizeNorthWestSouthEast.svelte';
+export { default as CursorsResizeRight } from './cursors/CursorsResizeRight.svelte';
+export { default as CursorsResizeUpDown } from './cursors/CursorsResizeUpDown.svelte';
+export { default as CursorsResizeUp } from './cursors/CursorsResizeUp.svelte';
+export { default as CursorsResizeWestEast } from './cursors/CursorsResizeWestEast.svelte';
+export { default as CursorsTextCursor } from './cursors/CursorsTextCursor.svelte';
+export { default as CursorsZoomIn } from './cursors/CursorsZoomIn.svelte';
+export { default as CursorsZoomOut } from './cursors/CursorsZoomOut.svelte';
+export { default as BombEmoji } from './emoji/BombEmoji.svelte';
+export { default as FaceBlowingKiss } from './emoji/FaceBlowingKiss.svelte';
+export { default as FaceSteamFromNose } from './emoji/FaceSteamFromNose.svelte';
+export { default as FaceTearsJoy } from './emoji/FaceTearsJoy.svelte';
+export { default as GrinningCat } from './emoji/GrinningCat.svelte';
+export { default as GrinningFaceSweat } from './emoji/GrinningFaceSweat.svelte';
+export { default as HeartArrow } from './emoji/HeartArrow.svelte';
+export { default as HundredPoints } from './emoji/HundredPoints.svelte';
+export { default as LoudlyCryingFace } from './emoji/LoudlyCryingFace.svelte';
+export { default as RedHeart } from './emoji/RedHeart.svelte';
+export { default as RobotEmoji } from './emoji/RobotEmoji.svelte';
+export { default as SeeMonkey } from './emoji/SeeMonkey.svelte';
+export { default as SkullCrossbones } from './emoji/SkullCrossbones.svelte';
+export { default as SmilingFaceHearts } from './emoji/SmilingFaceHearts.svelte';
+export { default as SmilingFaceHorns } from './emoji/SmilingFaceHorns.svelte';
+export { default as SmilingFaceSunglasses } from './emoji/SmilingFaceSunglasses.svelte';
+export { default as SnowflakeEmoji } from './emoji/SnowflakeEmoji.svelte';
+export { default as Snowman } from './emoji/Snowman.svelte';
+export { default as UmbrellaEmoji } from './emoji/UmbrellaEmoji.svelte';
+export { default as WinkingFaceTongue } from './emoji/WinkingFaceTongue.svelte';
+export { default as WinkingFace } from './emoji/WinkingFace.svelte';
+export { default as Humanoid } from './illustrations/Humanoid.svelte';
+export { default as Illustration01 } from './illustrations/Illustration01.svelte';
+export { default as Illustration02 } from './illustrations/Illustration02.svelte';
+export { default as Illustration03 } from './illustrations/Illustration03.svelte';
+export { default as Illustration04 } from './illustrations/Illustration04.svelte';
+export { default as Illustration05 } from './illustrations/Illustration05.svelte';
+export { default as Illustration06 } from './illustrations/Illustration06.svelte';
+export { default as Illustration07 } from './illustrations/Illustration07.svelte';
+export { default as Illustration08 } from './illustrations/Illustration08.svelte';
+export { default as Illustration09 } from './illustrations/Illustration09.svelte';
+export { default as Illustration10 } from './illustrations/Illustration10.svelte';
+export { default as Illustration11 } from './illustrations/Illustration11.svelte';
+export { default as Illustration12 } from './illustrations/Illustration12.svelte';
+export { default as Illustration } from './illustrations/Illustration.svelte';
+export { default as Illustration13 } from './illustrations/Illustration13.svelte';
+export { default as Illustration14 } from './illustrations/Illustration14.svelte';
+export { default as Illustration15 } from './illustrations/Illustration15.svelte';
+export { default as Illustration16 } from './illustrations/Illustration16.svelte';
+export { default as Illustration17 } from './illustrations/Illustration17.svelte';
+export { default as Illustration18 } from './illustrations/Illustration18.svelte';
+export { default as Illustration19 } from './illustrations/Illustration19.svelte';
+export { default as Illustration20 } from './illustrations/Illustration20.svelte';
+export { default as Illustration21 } from './illustrations/Illustration21.svelte';
+export { default as Illustration22 } from './illustrations/Illustration22.svelte';
+export { default as Illustration23 } from './illustrations/Illustration23.svelte';
+export { default as Illustration24 } from './illustrations/Illustration24.svelte';
+export { default as Illustration25 } from './illustrations/Illustration25.svelte';
+export { default as Illustration26 } from './illustrations/Illustration26.svelte';
+export { default as Illustration27 } from './illustrations/Illustration27.svelte';
+export { default as Illustration28 } from './illustrations/Illustration28.svelte';
+export { default as LineDrawing01 } from './illustrations/LineDrawing01.svelte';
+export { default as LineDrawing02 } from './illustrations/LineDrawing02.svelte';
+export { default as LineDrawing03 } from './illustrations/LineDrawing03.svelte';
+export { default as QrCodeBig } from './illustrations/QrCodeBig.svelte';
+export { default as Voice } from './illustrations/Voice.svelte';
+export { default as Image01 } from './images/Image01.svelte';
+export { default as Android } from './logos/Android.svelte';
+export { default as AppStore } from './logos/AppStore.svelte';
+export { default as AppleIntelligence2a } from './logos/AppleIntelligence2a.svelte';
+export { default as AppleIntelligence2b } from './logos/AppleIntelligence2b.svelte';
+export { default as AppleIntelligenceA } from './logos/AppleIntelligenceA.svelte';
+export { default as AppleIntelligenceB } from './logos/AppleIntelligenceB.svelte';
+export { default as Apple } from './logos/Apple.svelte';
+export { default as Arc } from './logos/Arc.svelte';
+export { default as Authenticator } from './logos/Authenticator.svelte';
+export { default as Behance } from './logos/Behance.svelte';
+export { default as ChatGpt } from './logos/ChatGpt.svelte';
+export { default as Claude } from './logos/Claude.svelte';
+export { default as Copilot } from './logos/Copilot.svelte';
+export { default as Discord } from './logos/Discord.svelte';
+export { default as Dribbble } from './logos/Dribbble.svelte';
+export { default as Dropbox } from './logos/Dropbox.svelte';
+export { default as Excel } from './logos/Excel.svelte';
+export { default as Facebook } from './logos/Facebook.svelte';
+export { default as FigmaA } from './logos/FigmaA.svelte';
+export { default as FigmaB } from './logos/FigmaB.svelte';
+export { default as Framer } from './logos/Framer.svelte';
+export { default as Gemini } from './logos/Gemini.svelte';
+export { default as Github } from './logos/Github.svelte';
+export { default as GoogleDrive } from './logos/GoogleDrive.svelte';
+export { default as GooglePlay } from './logos/GooglePlay.svelte';
+export { default as Google } from './logos/Google.svelte';
+export { default as Grok } from './logos/Grok.svelte';
+export { default as Gumroad } from './logos/Gumroad.svelte';
+export { default as ICloud } from './logos/ICloud.svelte';
+export { default as Instagram } from './logos/Instagram.svelte';
+export { default as LemonSqueezy } from './logos/LemonSqueezy.svelte';
+export { default as LinkedIn } from './logos/LinkedIn.svelte';
+export { default as Loop } from './logos/Loop.svelte';
+export { default as Mastercard } from './logos/Mastercard.svelte';
+export { default as Medium } from './logos/Medium.svelte';
+export { default as Messenger } from './logos/Messenger.svelte';
+export { default as Meta } from './logos/Meta.svelte';
+export { default as Microsoft } from './logos/Microsoft.svelte';
+export { default as Midjourney } from './logos/Midjourney.svelte';
+export { default as Nintendo } from './logos/Nintendo.svelte';
+export { default as Notion } from './logos/Notion.svelte';
+export { default as OneDrive } from './logos/OneDrive.svelte';
+export { default as OneNote } from './logos/OneNote.svelte';
+export { default as PayPal } from './logos/PayPal.svelte';
+export { default as Perplexity } from './logos/Perplexity.svelte';
+export { default as Pinterest } from './logos/Pinterest.svelte';
+export { default as PowerPoint } from './logos/PowerPoint.svelte';
+export { default as Reddit } from './logos/Reddit.svelte';
+export { default as RssLogo } from './logos/RssLogo.svelte';
+export { default as Slack } from './logos/Slack.svelte';
+export { default as Snapchat } from './logos/Snapchat.svelte';
+export { default as SnowLogo } from './logos/SnowLogo.svelte';
+export { default as Stripe } from './logos/Stripe.svelte';
+export { default as Svelte } from './logos/Svelte.svelte';
+export { default as Telegram } from './logos/Telegram.svelte';
+export { default as Threads } from './logos/Threads.svelte';
+export { default as TikTok } from './logos/TikTok.svelte';
+export { default as Twitch } from './logos/Twitch.svelte';
+export { default as Twitter } from './logos/Twitter.svelte';
+export { default as Visa } from './logos/Visa.svelte';
+export { default as WhatsApp } from './logos/WhatsApp.svelte';
+export { default as Word } from './logos/Word.svelte';
+export { default as XLogo } from './logos/XLogo.svelte';
+export { default as Youtube } from './logos/Youtube.svelte';
+export { componentNames } from './component-names';
+export type { ComponentCategory } from './component-names';
+export { RESOURCE_ICON_CONTEXT_KEY } from './lib/types';
+export { default as Icon } from './lib/Icon.svelte';
+export { default as IconProvider } from './lib/IconProvider.svelte';
 export {
-  icons,
-  findIcon,
-  findIconByPascalName,
-  getAllIconNames,
-  getIconsByCollection,
-} from "./icons";
-
-// 素材元数据
-export {
-  assets,
-  findAsset,
-  getAssetsByType,
-  getAllAssetTypes,
-} from "./assets";
-
-// Collections
-export {
-  collections,
-  findCollection,
-  listCollectionIds,
-} from "./collections";
-
-// 跨库映射
-export {
-  iconMappings,
-  findIconMapping,
-  listUsageIcons,
-} from "./icon-mappings";
-
-// 权重相似匹配
-export { WEIGHT_SIMILARITY, resolveWeight } from "./weight-similarity";
-
-// 解析器
-export { resolveIcon, resolveIconAsync, listResolutions } from "./icon-resolver";
-
-// Iconify 同步元数据（仅图标名索引，不含 SVG body）
-export {
-  iconifyCollections,
-  findIconifyCollection,
-  hasIconifyIcon,
-  type IconifyCollectionMeta,
-} from "./iconify-collections";
+  createSnowUIComponentIconResolver,
+  type ComponentIconResolverOptions,
+  type ComponentIconResolverRequest,
+} from './lib/component-icon-resolver';
